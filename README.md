@@ -1,0 +1,37 @@
+# MyWorks · 个人周回顾
+
+[FiveHourLabs](https://github.com/FiveHourLabs)　·　免费技能　·　Codex / Claude Code
+
+这周做了不少事，哪一项值得写进周报？用 Codex 或 Claude Code 留下你做决定的理由和可核对的结果。按一周的变化挑选、改写和导出，再把方法用到下一次工作。免费使用，笔记在本机，无需 MyWorks 账号。
+
+**先看示例**　下载 [Start.html](skills/myworks/assets/Start.html) 原文件后在浏览器打开。页面中的读书会为虚构案例。选择时间线上的节点看看哪次决定改变了结果，再试试「确认加入周报」。网页不会自动上传文件。
+
+## 通过 Git 安装
+
+在线安装地址为 https://github.com/FiveHourLabs/myworks-skill。
+
+先检查[技能文件](skills/myworks/SKILL.md)与来源。在线安装需要 Git 和 Node.js 22.20 或更高版本。在运行客户端的同一环境中执行。安装前保留同名技能目录里的自定义内容，覆盖安装会替换整个目录。已手动放到 Codex 个人目录的旧版请先移出，避免同名冲突。
+
+Claude Code 用户
+
+```sh
+npx skills@1.12.2 add FiveHourLabs/myworks-skill -g -a claude-code -s myworks --copy
+```
+
+Codex 用户
+
+```sh
+npx skills@1.12.2 add FiveHourLabs/myworks-skill -g -a codex -s myworks --copy
+```
+
+重新开一个会话。Claude Code 输入 `/myworks`，Codex 输入 `$myworks`。通过上述命令安装后，阅读器分别位于用户主目录中的 `.claude/skills/myworks/assets/Start.html` 或 `.agents/skills/myworks/assets/Start.html`。使用自定义配置时请核对实际路径。技能安装工具和 AI 客户端分别适用各自的数据政策。
+
+## 手动安装和退出
+
+从 GitHub 选择 **Code → Download ZIP** 后全部解压，打开 `skills/myworks/assets/Start.html`。如果拿到独立试用包，直接打开解压目录里的 `Start.html`。按「安装与使用」选择 Windows 原生、WSL 或 macOS / Linux，复制整个 `myworks` 文件夹到相应的个人技能目录。离线方案无需额外的编程运行环境。Windows 原生和 WSL 默认使用各自的主目录。
+
+- 保存一条真实决定，确认结果有据可查。用新会话找回理由。下次有变化就追加进展。
+- 从主目录 MyWorks/records 选择几份 Markdown 文件，按周和项目核对。只导出自己确认的文字和待核实项。重开前用「本地数据」下载私密备份，换设备可重新导入。
+- 同一会话里可以授权关键节点记录，也可以随时暂停。触发依赖模型判断，无常驻进程。整理内容会经过所使用的模型，工作资料请遵守所在环境的规定。
+- 用命令安装时可用 `npx skills@1.12.2 remove myworks -g -a claude-code` 或将末尾改为 `codex`。手动安装只移除对应技能文件夹。记录、导出和备份仍由自己保管。
+- 若要反馈，请只提供脱敏概述、客户端版本和复现步骤。请勿发送笔记、工作文件或聊天原文。
