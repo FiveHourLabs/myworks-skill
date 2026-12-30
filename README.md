@@ -41,7 +41,7 @@ MyWorks 的核心内容是可移植的 `skills/myworks/SKILL.md`。安装提示�
 
 - 支持 Agent Skills 目录的工具，例如 Codex、Claude Code、Qwen Code、OpenCode，直接安装 `skills/myworks`，并按工具说明选择个人目录或项目目录。
 - 支持插件市场的工具，安装仓库中的插件清单。
-- 使用规则文件、命令或扩展目录的工具，例如 Cursor、Windsurf、Cline、Roo Code、Kilo Code、Trae、WorkBuddy 等，作为适配目标，由当前 Agent 按工具格式映射同一份 Skill 内容。
+- 使用规则文件、命令或扩展目录的工具，例如 Cursor、Windsurf、Cline、Roo Code、Kilo Code、Trae 等，作为适配目标，由当前 Agent 按工具格式映射同一份 Skill 内容。WorkBuddy 可以通过 SkillHub 或“上传技能”导入包含 `SKILL.md` 的 ZIP。
 - 支持 MCP 的工具，可以另外接入本机 Bridge。公开 Vercel 页面本身不提供本机 MCP 服务。
 
 最后一类工具的目录和配置格式各不相同。当前版本保证提示词、无 npx 安装脚本和原始 Skill 文件可用，不把每个工具都宣称为已经完成原生一键安装。后续会按真实试用反馈增加适配器和验证矩阵。
