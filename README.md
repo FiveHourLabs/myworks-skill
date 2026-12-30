@@ -6,11 +6,34 @@
 
 **先看示例**　下载 [Start.html](skills/myworks/assets/Start.html) 原文件后在浏览器打开。页面中的读书会为虚构案例。选择时间线上的节点看看哪次决定改变了结果，再试试「确认加入周报」。网页不会自动上传文件。
 
+## 无需 Node 或 npx 的安装
+
+如果只是想安装 Skill，不需要 Node.js、npm、npx 或 Git。安装脚本从 GitHub 下载发布内容，覆盖前会询问，并会把旧目录改名备份。
+
+macOS / Linux 的 Codex 用户
+
+```sh
+curl --fail --location https://raw.githubusercontent.com/FiveHourLabs/myworks-skill/main/install.sh -o /tmp/myworks-install.sh
+sh /tmp/myworks-install.sh --agent codex
+```
+
+Claude Code 用户把命令中的 `codex` 改成 `claude-code`。需要脚本直接覆盖已有目录时再加 `--yes`。
+
+Windows PowerShell 用户
+
+```powershell
+$installer = Join-Path $env:TEMP 'myworks-install.ps1'
+Invoke-WebRequest https://raw.githubusercontent.com/FiveHourLabs/myworks-skill/main/install.ps1 -OutFile $installer
+powershell -ExecutionPolicy Bypass -File $installer -Agent codex
+```
+
+这条路径适合把本页网址交给 Codex。Codex 可以读取说明、下载脚本并在执行前展示本机变更，用户确认后才会写入个人 Skill 目录。网页本身不会静默写入本机文件。
+
 ## 通过 Git 安装
 
 在线安装地址为 https://github.com/FiveHourLabs/myworks-skill。
 
-先检查[技能文件](skills/myworks/SKILL.md)与来源。在线安装需要 Git 和 Node.js 22.20 或更高版本。在运行客户端的同一环境中执行。安装前保留同名技能目录里的自定义内容，覆盖安装会替换整个目录。已手动放到 Codex 个人目录的旧版请先移出，避免同名冲突。
+先检查[技能文件](skills/myworks/SKILL.md)与来源。在线安装需要 Git 和 Node.js 22.20 或更高版本。在运行客户端的同一环境中执行。安装前保留同名技能目录里的自定义内容，覆盖安装会替换整个目录。已手动放到 Codex 个人目录的旧版请先移出，避免同名冲突。Node.js 20 会在安装器完成复制后出现 `Map.groupBy is not a function`，请升级到 Node.js 22，或者使用上面的无 npx 安装脚本。
 
 Claude Code 用户
 
