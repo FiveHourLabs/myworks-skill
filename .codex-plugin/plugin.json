@@ -1,0 +1,28 @@
+{
+  "name": "myworks",
+  "version": "0.2.0",
+  "description": "Turn daily AI work into grounded weekly reviews, career evidence, and reusable personal assets.",
+  "author": {
+    "name": "FiveHourLabs"
+  },
+  "homepage": "https://myworks-web.vercel.app/",
+  "repository": "https://github.com/FiveHourLabs/myworks-skill",
+  "license": "MIT",
+  "keywords": ["work review", "career evidence", "personal knowledge", "skills"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MyWorks",
+    "shortDescription": "Turn daily AI work into weekly reviews and reusable assets",
+    "longDescription": "MyWorks helps you preserve selected decisions, review a week of work, and polish verified work into career evidence or reusable Skills. Notes stay in your local MyWorks folder.",
+    "developerName": "FiveHourLabs",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://myworks-web.vercel.app/",
+    "brandColor": "#08745E",
+    "defaultPrompt": [
+      "Help me install and start using MyWorks for local weekly reviews.",
+      "Review my selected MyWorks records and suggest one reusable work asset."
+    ],
+    "screenshots": []
+  }
+}

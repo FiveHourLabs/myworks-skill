@@ -29,6 +29,17 @@ powershell -ExecutionPolicy Bypass -File $installer -Agent codex
 
 这条路径适合把本页网址交给 Codex。Codex 可以读取说明、下载脚本并在执行前展示本机变更，用户确认后才会写入个人 Skill 目录。网页本身不会静默写入本机文件。
 
+## Codex 插件安装
+
+这个仓库同时提供 Codex 插件清单。当前 Codex CLI 可以直接使用插件市场安装，不需要 Node.js 或 npx。
+
+```sh
+codex plugin marketplace add FiveHourLabs/myworks-skill
+codex plugin add myworks@fivehourlabs
+```
+
+安装后重启 Codex。ChatGPT 桌面端可以在 Plugins Directory 里选择这个市场并安装 MyWorks。公开插件目录收录仍需要单独提交审核，收录后用户可以在 ChatGPT / Codex 的插件界面安装，不再需要执行上述命令。
+
 ## 通过 Git 安装
 
 在线安装地址为 https://github.com/FiveHourLabs/myworks-skill。
