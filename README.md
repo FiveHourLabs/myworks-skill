@@ -10,6 +10,12 @@
 
 如果只是想安装 Skill，不需要 Node.js、npm、npx 或 Git。安装脚本从 GitHub 下载发布内容，覆盖前会询问，并会把旧目录改名备份。
 
+Codex 用户也可以直接把这个网址发给 Codex，并要求使用内置的 `$skill-installer` 安装它：
+
+https://github.com/FiveHourLabs/myworks-skill/tree/main/skills/myworks
+
+Codex 会在执行本机写入前显示安装动作。确认后，重新开始一个会话即可使用 `$myworks`。这条路径使用 Codex 自带的 Python 安装器，不需要 npx。
+
 macOS / Linux 的 Codex 用户
 
 ```sh
