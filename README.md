@@ -1,8 +1,8 @@
 # MyWorks · 个人周回顾
 
-[FiveHourLabs](https://github.com/FiveHourLabs)　·　免费技能　·　Codex / Claude Code
+[FiveHourLabs](https://github.com/FiveHourLabs)　·　免费技能　·　Agent Skills
 
-这周做了不少事，哪一项值得写进周报？用 Codex 或 Claude Code 留下你做决定的理由和可核对的结果。按一周的变化挑选、改写和导出，再把方法用到下一次工作。免费使用，笔记在本机，无需 MyWorks 账号。
+这周做了不少事，哪一项值得写进周报？用支持 Agent Skills 的工具留下你做决定的理由和可核对的结果。按一周的变化挑选、改写和导出，再把方法用到下一次工作。免费使用，笔记在本机，无需 MyWorks 账号。
 
 **先看示例**　下载 [Start.html](skills/myworks/assets/Start.html) 原文件后在浏览器打开。页面中的读书会为虚构案例。选择时间线上的节点看看哪次决定改变了结果，再试试「确认加入周报」。网页不会自动上传文件。
 
@@ -34,6 +34,17 @@ powershell -ExecutionPolicy Bypass -File $installer -Agent codex
 ```
 
 这条路径适合把本页网址交给 Codex。Codex 可以读取说明、下载脚本并在执行前展示本机变更，用户确认后才会写入个人 Skill 目录。网页本身不会静默写入本机文件。
+
+## 多种 Agent 工具的适配边界
+
+MyWorks 的核心内容是可移植的 `skills/myworks/SKILL.md`。安装提示词不会假设工具一定是 Codex 或 Claude Code，而是要求当前 Agent 先识别自己的原生扩展方式。
+
+- 支持 Agent Skills 目录的工具，例如 Codex、Claude Code、Qwen Code、OpenCode，直接安装 `skills/myworks`，并按工具说明选择个人目录或项目目录。
+- 支持插件市场的工具，安装仓库中的插件清单。
+- 使用规则文件、命令或扩展目录的工具，例如 Cursor、Windsurf、Cline、Roo Code、Kilo Code、Trae、WorkBuddy 等，作为适配目标，由当前 Agent 按工具格式映射同一份 Skill 内容。
+- 支持 MCP 的工具，可以另外接入本机 Bridge。公开 Vercel 页面本身不提供本机 MCP 服务。
+
+最后一类工具的目录和配置格式各不相同。当前版本保证提示词、无 npx 安装脚本和原始 Skill 文件可用，不把每个工具都宣称为已经完成原生一键安装。后续会按真实试用反馈增加适配器和验证矩阵。
 
 ## Codex 插件安装
 
